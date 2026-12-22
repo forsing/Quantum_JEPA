@@ -59,9 +59,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3119,17 +3119,17 @@ Pauli Fidelity Learning | Exact Global MAP
 loto7_4740_k101.csv
 VALIDACIJA | NLL 17.68018629
 TEST       | NLL 17.94974958
-NEXT       | 01 09 12 15 17 18 30
+NEXT       | 01 x 12 y 17 z 30
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 17.70328407
 TEST       | NLL 17.90517694
-NEXT       | 10 11 15 16 21 23 29
+NEXT       | 10 x 15 y 21 z 29
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 17.65046844
 TEST       | NLL 17.60482661
-NEXT       | 01 07 10 13 15 18 31
+NEXT       | 01 x 10 y 15 z 31
 
 ==================================================================
 """
